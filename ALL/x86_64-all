@@ -4365,8 +4365,6 @@
 ◆ watch : Execute a program periodically, showing output fullscreen [procps]. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ watch : Run a command periodically and displays its output [busybox]. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ watch : Run a command periodically and displays its output [busybox]. To install it use the --soarpkg flag or the .soarpkg extension.
-◆ watchdog : Monitor the system for hangs or failures, restarting it if necessary [busybox]. To install it use the --soarpkg flag or the .soarpkg extension.
-◆ watchdog : Monitor the system for hangs or failures, restarting it if necessary [busybox]. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ wavpack : Encode audio files to wavpack [wavpack]. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ waybackfetch : Tool for fetching all the available waybackmachine snapshot urls. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ waybackrobots : Enumerate old versions of robots.txt paths using Wayback Machine for content discovery. To install it use the --soarpkg flag or the .soarpkg extension.
