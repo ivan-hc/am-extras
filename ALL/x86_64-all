@@ -1720,7 +1720,6 @@
 ◆ freeramdisk : Free all memory used by the specified ramdisk [busybox]. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ freerdp : Free implementation of the Remote Desktop Protocol [freerdp]. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ freq : Like 'sort. To install it use the --soarpkg flag or the .soarpkg extension.
-◆ frpc : Fast Reverse Proxy. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ frps : Fast Reverse Proxy. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ fscan : A comprehensive intranet scanning tool. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ fsck : Check a Linux ext2/ext3/ext4 file system [e2fsprogs]. To install it use the --soarpkg flag or the .soarpkg extension.
