@@ -2183,7 +2183,6 @@
 ◆ multisubstitute : Perform several substitutions at once in its argv & execute a program [execline]. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ multisubstitute : Perform several substitutions at once in its argv & execute a program [execline]. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ mup : Micro μ file Uploader. To install it use the --soarpkg flag or the .soarpkg extension.
-◆ mux : Mux streams of input events [interception-tools]. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ mv : Move (rename) files [coreutils-uutils]. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ mv : Move (rename) files [coreutils-vlang]. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ mv : Move (rename) files [coreutils]. To install it use the --soarpkg flag or the .soarpkg extension.
