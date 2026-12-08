@@ -3791,7 +3791,6 @@
 ◆ users : Print the user names of users currently logged in to the current host [coreutils]. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ usleep : Pause for N microseconds [busybox]. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ usleep : Pause for N microseconds [busybox]. To install it use the --soarpkg flag or the .soarpkg extension.
-◆ usque : FOSS reimplementation of the Cloudflare WARP client's MASQUE protocol. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ utmpdump : Dump UTMP and WTMP files in raw format [util-linux]. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ uudecode : Decode an uuencoded file [sharutils]. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ uudecode : Uudecode a file Finds outfile name in uuencoded source unless -o is given [busybox]. To install it use the --soarpkg flag or the .soarpkg extension.
