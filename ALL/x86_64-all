@@ -1204,7 +1204,6 @@
 ◆ dae : eBPF-based Linux high-performance Transparent Proxy solution. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ daemonize : Run a program as a Unix daemon. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ dagger-cli : A portable devkit for CI/CD pipelines. To install it use the --soarpkg flag or the .soarpkg extension.
-◆ dagu : Cron alternative with a Web UI. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ dalfox : A powerful open-source XSS scanner and utility focused on automation. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ dasel : Select, put and delete data from JSON, TOML, YAML, XML and CSV files with a single tool. To install it use the --soarpkg flag or the .soarpkg extension.
 ◆ dash : POSIX compliant shell that aims to be as small as possible. To install it use the --soarpkg flag or the .soarpkg extension.
